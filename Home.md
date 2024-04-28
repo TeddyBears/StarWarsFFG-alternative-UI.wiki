@@ -15,7 +15,7 @@ In the actor sheet, select the _Sheet_ and in the dialog box change _this sheet_
 * Careers, specialities, force power and Signature abilities are now regrouped. This to take less height. and remove the scroll.
 ![swffg-actor-alt-details](https://github.com/TeddyBears/StarWarsFFG-alternative-UI/assets/4170107/c138821a-bd79-45d3-a3a0-d294e96c8557)
 
-* Force pool are now with Wounds, Strain, Defence and Soak box at the top pf the sheet.
+* Force pool are now with Wounds, Strain, Defense and Soak box at the top pf the sheet.
     * Soak was added into defence block  
 ![swffg-actor-alt-blocks](https://github.com/TeddyBears/StarWarsFFG-alternative-UI/assets/4170107/ba886761-4ba1-4502-be2c-108612d69136)
 
