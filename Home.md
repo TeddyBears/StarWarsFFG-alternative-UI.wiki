@@ -2,6 +2,7 @@ Welcome to the StarWarsFFG-alternative-UI wiki!
 
 # Overview
 This module change the layout of the character actor sheet.
+It does not change other interfaces. So dialog box still use the default theme.
 
 ## Change the sheet
 In the actor sheet, select the _Sheet_ and in the dialog box change _this sheet_ value to "Actor - Alternative sheet"
