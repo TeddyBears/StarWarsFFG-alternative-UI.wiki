@@ -6,7 +6,7 @@ This module change the layout of the character actor sheet and some item sheets
 ## Main tab
 | Screenshot|Modifications|
 | ------------- | ------------- |
-| ![actor_main](https://github.com/user-attachments/assets/4001ebaa-975e-410c-93b4-71d4a147e105) | Menu is on the top of the sheet above the sheet type (Character, Nemesis...)<br/>Career, specialization, force power and abilities are in the same pool and display inline to avoid long list<br/>Picture of the actor has a halo effect. Not for vehicle<br/>Force pool is with wounds and strain<br/>Wounds block has a direct link to the critical tab<br/>Soak value is inside the defence block<br/>All combat skills are on the right |
+| ![actor_main](https://github.com/user-attachments/assets/4001ebaa-975e-410c-93b4-71d4a147e105) | Menu is on the top of the sheet above the sheet type (Character, Nemesis...)<br/>Career, specialization, force power and abilities are in the same block and displayed inline to avoid long list<br/>Picture of the actor has a halo effect. Not for vehicle<br/>Force pool is with wounds and strain<br/>Wounds block has a direct link to the critical tab<br/>Soak value is inside the defence block<br/>All combat skills are on the right |
 
 ## Talent tab
 | Screenshot|Modifications|
