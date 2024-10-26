@@ -22,7 +22,7 @@ This module change the layout of the character actor sheet and some item sheets
 ## Main tab
 | Screenshot|Modifications|
 | ------------- | ------------- |
-|![vehicle_main](https://github.com/user-attachments/assets/ea7b5dcc-0169-4b37-9691-2d8f407f5318)|Characteristics rend like for other actors<br>Remove weapon and attachement<br>Add crew in this tab<br>remove encum capacity<br>Add navcomputer<br>Add hyperdrive<br>Add pasager capacity<br>Add consumables<b>Add sensor<br>Add vehicle space checkbox|
+|![vehicle_main](https://github.com/user-attachments/assets/ea7b5dcc-0169-4b37-9691-2d8f407f5318)|Characteristics rend like for other actors<br>Remove weapon and attachement<br>Add crew in this tab<br>remove encum capacity<br>Add navcomputer<br>Add hyperdrive<br>Add pasager capacity<br>Add consumables<br>Add sensor<br>Add vehicle space checkbox|
 
 ## Cargo tab
 | Screenshot|Modifications|
