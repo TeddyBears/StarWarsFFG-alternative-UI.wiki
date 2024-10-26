@@ -11,7 +11,7 @@ This module change the layout of the character actor sheet and some item sheets
 ## Talent tab
 | Screenshot|Modifications|
 | ------------- | ------------- |
-|![actor_talent](https://github.com/user-attachments/assets/7ff3ab1c-ac62-4a67-a562-3d803a96c583)|Force power and signature abilities are display in a row of 2 blocks|
+|![actor_talent](https://github.com/user-attachments/assets/7ff3ab1c-ac62-4a67-a562-3d803a96c583)|Force power and signature abilities are displayed in a row of 2 blocks|
 
 ## Obligations tab
 | Screenshot|Modifications|
