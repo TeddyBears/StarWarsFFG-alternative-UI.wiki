@@ -60,6 +60,13 @@ In the module option you can change some colors for the Main and Datapad theme:
 | ------------- | ------------- |
 |<img src="https://github.com/user-attachments/assets/30ff9de1-4abc-4cda-aab6-78c18eb36c64" width="300"> |<img src="https://github.com/user-attachments/assets/fe3442cb-69fa-4af1-8511-91118e59b0b8" width="300">|
 
+### Specializations, Force Powers and Signature abilities
+| Screenshots|Modifications|
+| ------------- | ------------- |
+|<img src="https://github.com/user-attachments/assets/5de74c7f-e8c6-46c0-b383-1ee5fe6c695d" width="300"><br><img src="https://github.com/user-attachments/assets/aa74dcda-c801-4b2f-a31a-c6f890cafdb3" width="300"><br><img src="https://github.com/user-attachments/assets/dbd7d4ba-800e-488d-be98-3a49e501612f" width="300">|Increase the minimum height for talent description<br>Move purchase and modifiers icons to the top right
+
+
+
 ## Journal
 __/!\ Important: because it is only a modification of the background image there is no alternative sheet for journal. The modifications are apply automatically__
 <img src="https://github.com/user-attachments/assets/0a02f651-b3c8-468a-bc74-b034af0bfd25" width="300">
