@@ -32,7 +32,13 @@ In the module option you can change some colors for the Main and Datapad theme:
 ### Main tab
 | Screenshot|Modifications|
 | ------------- | ------------- |
-|<img src="https://github.com/user-attachments/assets/4001ebaa-975e-410c-93b4-71d4a147e105" width="300"> | Menu is on the top of the sheet above the sheet type (Character, Nemesis...)<br/>Career, specialization, force power and abilities are in the same block and displayed inline to avoid long list<br/>Picture of the actor has a halo effect. Not for vehicle<br/>Force pool is with wounds and strain<br/>Wounds block has a direct link to the critical tab<br/>Soak value is inside the defence block<br/>All combat skills are on the right |
+|<img src="https://github.com/user-attachments/assets/4001ebaa-975e-410c-93b4-71d4a147e105" width="300"> | Menu is on the top of the sheet above the sheet type (Character, Nemesis...)<br/>Career, specialization, force power and abilities are in the same block and displayed inline to avoid long list<br/>Picture of the actor has a halo effect. Not for vehicle<br/>Force pool block is placed with wounds and strain blocks<br/>Wounds block has a direct link to the critical tab<br/>Soak value is inside the defence block<br/>All combat skills are on the right<br> Purchase skill icon is placed after the charateristic's skill<br> Add a icon to open skill description compendium |
+
+### Equipment tab
+| Screenshot|Modifications|
+| ------------- | ------------- |
+|<img src="https://github.com/user-attachments/assets/0f4edde2-525f-42ad-b408-d8a0169858ab" width="300"> |Align all header and list btween them<br>Display emcumbrance for all items|
+
 
 ### Talent tab
 | Screenshot|Modifications|
@@ -53,7 +59,7 @@ In the module option you can change some colors for the Main and Datapad theme:
 ### Cargo tab
 | Screenshot|Modifications|
 | ------------- | ------------- |
-|<img src="https://github.com/user-attachments/assets/e48a9efe-75ba-42da-a50c-023c20b3305c" width="300"> |Add weapon<br>Add attachement<br>Add emcum capacity<br>Add Hard points|
+|<img src="https://github.com/user-attachments/assets/e48a9efe-75ba-42da-a50c-023c20b3305c" width="300"> |Add weapon<br>Add attachement<br>Add emcum capacity<br>Add Hard points<br> Display encumbrance|
 
 ## Items
 | Species example|Talent example|
